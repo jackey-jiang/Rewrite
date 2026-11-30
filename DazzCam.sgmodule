@@ -1,0 +1,10 @@
+#!name=DazzCam
+#!desc=Dazz Cam - Vintage Camera 解锁 Pro（仅 DazzCam）
+#!author=jackey-jiang
+#!homepage=https://github.com/jackey-jiang/Rewrite
+
+[Script]
+DazzCam = type=http-response,pattern=^https?:\/\/buy\.itunes\.apple\.com\/verifyReceipt$,requires-body=1,max-size=0,script-path=https://raw.githubusercontent.com/jackey-jiang/Rewrite/main/itunes/DazzCam.js
+
+[MITM]
+hostname = %APPEND% buy.itunes.apple.com
